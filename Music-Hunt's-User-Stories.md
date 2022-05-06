@@ -26,7 +26,7 @@ As a registered and unauthorized user, I would like to be able to log in to the 
 * As a logged-in user, adding albums to a personal favorite list of mine should be accessible with a button next to each album. 
 
 **Delete List**
-* As a logged-in user, I want to be able to delete my list by clicking a delete button associated with a specific album.
+* As a logged-in user, I want to be able to an album off my list by clicking a delete button associated with a specific album.
 
 # Search
 * I want to be able to search specific albums and reviews with date-created, rating, and title. 
