@@ -47,14 +47,14 @@ Displays user's info and their favorite list.
 
 
 ### Logged-In Home Page
-Displays the home page with user's name on top.
+Displays the home page with user's name on top and multiple album sections.
 
 
 ****Path:**** ```/musicHunt```
 
 ****Routes:****
 
-```get /``` - Shows Featured Albums and Editors Pick section
+```get /``` - Shows Top 10 Featured Albums & Editors Section
 
 ```post /search/:<searched item>``` - Searches the album database
 
