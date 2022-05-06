@@ -33,6 +33,8 @@ As a logged-in user, I want to be able to see my profile with the following feat
 * As a logged-in user, I want to be able to an album off my list by clicking a delete button associated with a specific album.
 
 # Search
-* I want to be able to search specific albums and reviews with date-created, rating, and title. 
+
+I want to be able to search specific albums and reviews with date-created, rating, and title. 
+*After I submit my search request I am redirected to a page where I can see a list of my results
 
 
