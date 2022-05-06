@@ -53,12 +53,14 @@ Displays the home page with user's name on top.
 ****Path:**** ```/musicHunt```
 
 ****Routes:****
+```get /``` - Shows Featured Albums and Editors Pick section
 
 ```post /search/:<searched item>``` - Searches the album database
 
 ```get /newForm``` - Reviews, comments for specific album
 
 ```post /newForm``` - Posting and commenting on a review
+
 
 
 
