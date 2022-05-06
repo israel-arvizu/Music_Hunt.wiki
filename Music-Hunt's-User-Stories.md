@@ -36,6 +36,6 @@ As a logged-in user, I want to be able to see my profile with the following feat
 
 I want to be able to search specific albums and reviews with date-created, rating, and title.
  
-*After I submit my search request I am redirected to a page where I can see a list of my results
+* After I submit my search request I am redirected to a page where I can see a list of my results
 
 
