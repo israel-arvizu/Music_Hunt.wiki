@@ -5,14 +5,13 @@ Music Hunt, a Product Hunt clone, is a website where you can browse your favorit
 ##  PROFILE PAGE
   * Unregistered users can sign up via a generic sign-up submission form.
   * User's profile page contains a list posts created by the user.
-  * Users can save deals which are stored in saved lists.
+  * Users can save albums which are stored in saved lists.
 
-## PRODUCTS/DEALS
-A deals page contains
+## Albums
+A album page contains
 *   Product image fetched from an external API
-*   Link to an external website where users can buy the product
-*   User description
-*   User info that posted a deal
+*   Album description
+*   Album name & rating
 
 ## DEAL DISCUSSION
 *  Users can leave a review via form submission
