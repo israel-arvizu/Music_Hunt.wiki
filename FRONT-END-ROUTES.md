@@ -1,6 +1,4 @@
-# FRONT-END ROUTES
-
-## User-facing routes
+# USER FACING ROUTES
 
 
 ### Log-In Page
