@@ -1,1 +1,1 @@
-![](https://drawsql.app/three-musketeers-co-/diagrams/deal-hunt#)
+[MUSIC HUNT DATABASE SCHEMA ](https://drawsql.app/three-musketeers-co-/diagrams/deal-hunt#)
