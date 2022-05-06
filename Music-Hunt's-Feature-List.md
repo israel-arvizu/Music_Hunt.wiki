@@ -1,6 +1,6 @@
 # MVP Feature List
 
-Deal Hunt, a Product Hunt clone, is a website where you can find virtually any deal on the web, share unique deals with other users, and engage in deal-related discussions.
+Music Hunt, a Product Hunt clone, is a website where you can browse your favorite albums and share your music with other music lovers, by participating in reviews, liking albums, and posting discussions.
 
 ##  PROFILE PAGE
   * Unregistered users can sign up via a generic sign-up submission form.
