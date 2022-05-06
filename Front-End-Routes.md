@@ -5,7 +5,7 @@
 ### Log-In Page
 Displays a log-in form
 
-Path: /login
+Path: ```/login```
 
 Routes:
 get /login - Log-in form display
