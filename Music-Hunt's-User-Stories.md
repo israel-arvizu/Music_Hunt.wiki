@@ -14,7 +14,8 @@ As a registered and unauthorized user, I would like to be able to log in to the 
 * If I don't have a registered account, there should be a clear and visible button where I should be able to "Sign-Up"
 
 **Profile-Page**
-*As a logged-in user, I want to be able to see my profile with the following features.
+
+As a logged-in user, I want to be able to see my profile with the following features.
 * I want to be able to see my profile picture, my short bio, and my username.
 * I want to be able to see my favorite list.
 
