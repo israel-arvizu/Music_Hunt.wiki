@@ -4,7 +4,6 @@ Music Hunt, a Product Hunt clone, is a website where you can browse your favorit
 
 ##  PROFILE PAGE
   * Unregistered users can sign up via a generic sign-up submission form.
-  * User's profile page contains a list of followers/users they follow.
   * User's profile page contains a list posts created by the user.
   * Users can save deals which are stored in saved lists.
 
@@ -26,4 +25,5 @@ A deals page contains
 ## BONUS
 Users can browse the site, find deals and read discussions without signing in.
 Registered users can post deals, participate in discussions, and create deal lists.
+* User's profile page contains a list of followers/users they follow.
 
