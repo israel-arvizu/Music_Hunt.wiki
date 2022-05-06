@@ -6,3 +6,15 @@ This web app uses the following API routes to dynamically update the page to cre
  * ``` DELETE /api/favorite-lists/:id ```
 * ``` POST /api/favorite-lists/:id ``` 
 * ``` PUT /api/favorite-lists/:id ``` 
+
+# Reviews
+* A logged-in user should be able to post a review and see it added in real time without the need for refreshing.
+ * ``` DELETE /api/review/:id ```
+* ``` POST /api/review/:id ``` 
+* ``` PUT /api/review/:id ```
+
+# Comments
+* A logged-in user should be able to post a comment under a review and see it added in real time without the need for refreshing.
+ * ``` DELETE /api/review/:id/
+* ``` POST /api/review/:id ``` 
+* ``` PUT /api/review/:id ```
