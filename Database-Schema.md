@@ -2,5 +2,5 @@
 
 
 
-![DATABASE SCHEMA](https://user-images.githubusercontent.com/99278056/167175846-d0e4dc91-0e51-42c2-b23d-b452ef114ca0.png)
+![DATABASE SCHEMAfinal](https://user-images.githubusercontent.com/99278056/167497545-b0f52512-6529-4ea2-83b6-a25555bfe2e2.png)
 
