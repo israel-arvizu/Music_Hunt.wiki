@@ -1,0 +1,1 @@
+Check the Sign Out button; is it supposed to delete the cookies when clicked on?
