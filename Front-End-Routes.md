@@ -38,9 +38,9 @@ Displays user's info and their favorite list.
 
 ****Routes:****
 
-```get /user-profile/:id``` - User's profile page
+```get /users/:id``` - User's profile page
 
-```get /user-profile/favorite-list/:id``` - User's favorite list
+```get /users/favorite-list/:id``` - User's favorite list
 
 
 ***
