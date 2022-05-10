@@ -34,7 +34,7 @@ Displays a sign up form.
 ### Profile Page
 Displays user's info and their favorite list.
 
-****Path:**** ```/user-profile```
+****Path:**** ```/users```
 
 ****Routes:****
 
