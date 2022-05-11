@@ -8,3 +8,8 @@ Query for Favorite List needs work.
 ***
 
 Error for not being authenticated.
+
+
+***
+
+Delete Profile needs to be set up.
