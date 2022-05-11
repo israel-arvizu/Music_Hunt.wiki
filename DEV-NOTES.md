@@ -3,3 +3,8 @@ Check the ```Sign Out``` button; is it supposed to delete the cookies when click
 ***
 
 Query for Favorite List needs work.
+
+
+***
+
+Error for not being authenticated.
