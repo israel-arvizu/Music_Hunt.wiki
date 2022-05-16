@@ -2,7 +2,7 @@
 
 Music Hunt, a Product Hunt clone, is a website where you can browse your favorite albums and share your music with other music lovers, by participating in reviews, liking albums, and posting discussions.
 
-##  PROFILE PAGE
+##  Profile Page
   * Unregistered users can sign up via a generic sign-up submission form.
   * User's profile page contains a favorite list board created by the user.
   * Users can edit profile name.
@@ -19,9 +19,9 @@ A album page contains
 *  Album board contains all reviews about a particular album
 *  Users can edit or delete a comment on a review
  
-## SEARCH 
+## Search
 * Search database by album or keyword
 
-## BONUS
+## Bonus
 * Users are able to add to remove Album's to a favorited list and be displayed in their profile page in real time
 * Users can also remove Album's
