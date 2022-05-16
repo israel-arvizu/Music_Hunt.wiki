@@ -16,7 +16,7 @@ As a registered and unauthorized user, I would like to be able to log in to the 
 **Profile-Page**
 
 As a logged-in user, I want to be able to see my profile with the following features.
-* I want to be able to see my profile picture, my short bio, and my username.
+* I want to be able to see my profile picture, my date created, my name.
 * I want to be able to see my favorite list.
 
 
@@ -30,11 +30,11 @@ As a logged-in user, I want to be able to see my profile with the following feat
 * As a logged-in user, adding albums to a personal favorite list of mine should be accessible with a button next to each album. 
 
 **Delete List**
-* As a logged-in user, I want to be able to an album off my list by clicking a delete button associated with a specific album.
+* As a logged-in user, I want to be able to delete an album off my list by clicking a delete button associated with a specific album.
 
 # Search
 
-I want to be able to search specific albums and reviews with date-created, rating, and title.
+I want to be able to search specific albums and reviews with album name.
  
 * After I submit my search request I am redirected to a page where I can see a list of my results
 
